@@ -17,6 +17,7 @@ return {
 			go = { "goimports", "gofmt" },
 			java = { "google-java-format" },
 			kotlin = { "ktlint" },
+			python = { "ruff_organize_imports", "ruff_format" },
 			rust = { "rustfmt" },
 			terraform = { "terraform_fmt" },
 			["terraform-vars"] = { "terraform_fmt" },
